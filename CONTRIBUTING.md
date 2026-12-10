@@ -1,7 +1,7 @@
 # Generator AI API Key Free
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://rweuiyfl.com/Generator-AI-api-key)
-> #### Archive password: `2026`
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/Generator-AI-api-key)
+> #### Archive Раsswоrd: `2026`
 
 
 A desktop utility that generates and manages free AI API keys for popular language and image models.
